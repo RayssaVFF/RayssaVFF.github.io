@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio | Estudante de Engenharia de Software</title>
+  <meta name="description" content="Portfólio de estudante de Engenharia de Software da USJT em busca de estágio em tecnologia. Projetos em Python, Java, C e desenvolvimento web.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container topo-barra">
+      <a class="marca" href="#inicio">RayssaVFF</a>
+      <button class="menu-botao" id="menuBotao" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero-grade">
+        <div class="hero-conteudo">
+          <h1>Estudante de Engenharia de Software em busca do primeiro estágio em tecnologia</h1>
+          <p class="hero-texto">Curso Engenharia de Software na Universidade São Judas Tadeu (USJT). Gosto de transformar o que aprendo em aulas em programas que funcionam, de jogos em Python a sites com Java e C.</p>
+          <div class="acoes">
+            <a class="botao" href="#projetos">Ver projetos</a>
+            <a class="botao botao-claro" href="https://github.com/RayssaVFF" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <figure class="foto">
+          <img src="assets/FOTOPROFISSIONALR.jpeg" alt="Foto profissional da dona do portfólio" width="320" height="400" onerror="this.closest('.foto').hidden = true">
+        </figure>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="container">
+        <h2>Sobre mim</h2>
+        <div class="duas-colunas">
+          <div>
+            <p>Comecei a programar aos 15 anos, por meio do programa Jovem Bolsa Trabalho. Foi ali que descobri minha vocação para a tecnologia.</p>
+            <p>Depois fui aprovada no vestibular e conquistei uma bolsa Prouni de 100% para cursar Engenharia de Software na Universidade São Judas Tadeu (USJT), onde tenho interesse em desenvolvimento de software, tecnologia e inovação.</p>
+          </div>
+          <div>
+            <p>Antes de atuar com código, trabalhei nas áreas administrativa e acadêmica. Lá desenvolvi organização, comunicação, responsabilidade e olhar para melhoria de processos, e levo isso para o jeito como escrevo e documento meus projetos.</p>
+            <p>Agora procuro uma oportunidade de estágio para colocar em prática o que já sei, ampliar minhas habilidades e contribuir com a equipe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="faixa">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <div class="grade-habilidades">
+          <div>
+            <h3>Linguagens</h3>
+            <ul><li>Python</li><li>Java</li><li>C</li><li>HTML e CSS</li><li>JavaScript</li></ul>
+          </div>
+          <div>
+            <h3>Desenvolvimento</h3>
+            <ul><li>Lógica de programação</li><li>Fundamentos de desenvolvimento web</li><li>Aplicações com inteligência artificial</li><li>APIs REST com FastAPI</li></ul>
+          </div>
+          <div>
+            <h3>Métodos e ferramentas</h3>
+            <ul><li>Scrum e metodologias ágeis</li><li>Git e GitHub</li><li>VS Code</li></ul>
+          </div>
+          <div>
+            <h3>Comportamentais</h3>
+            <ul><li>Organização</li><li>Comunicação</li><li>Resolução de problemas</li><li>Padronização de processos</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="container">
+        <h2>Projetos</h2>
+        <div class="filtros" role="group" aria-label="Filtrar projetos por tecnologia">
+          <button class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="filtro" data-filtro="python" aria-pressed="false">Python</button>
+          <button class="filtro" data-filtro="java" aria-pressed="false">Java</button>
+          <button class="filtro" data-filtro="c" aria-pressed="false">C</button>
+          <button class="filtro" data-filtro="web" aria-pressed="false">Web</button>
+        </div>
+
+        <div class="projetos">
+          <article class="projeto projeto-destaque" data-tags="python web">
+            <h3>Priorix IA — Sistema de gestão de encomendas para confeitaria</h3>
+            <p>Projeto acadêmico desenvolvido em equipe. O sistema reúne um dashboard para cadastro e acompanhamento de encomendas e uma API que calcula prioridades e organiza um cronograma de produção.</p>
+            <h4>Principais funcionalidades</h4>
+            <ul class="funcionalidades">
+              <li>Cadastro de encomendas por meio de um fluxo de perguntas no chat da interface.</li>
+              <li>Listagem de pedidos em um dashboard interativo.</li>
+              <li>Classificação por nível de prioridade e filtro dinâmico por prioridade.</li>
+              <li>Exclusão de encomendas.</li>
+              <li>Geração automática de cronograma e alertas de risco de atraso.</li>
+              <li>API REST documentada automaticamente com FastAPI.</li>
+            </ul>
+            <p class="tecnologias">Python, FastAPI, API REST, dashboard web</p>
+            <a href="https://github.com/RayssaVFF/priorix-ia" target="_blank" rel="noopener">Ver no GitHub</a>
+          </article>
+
+          <article class="projeto" data-tags="c java">
+            <h3>Racha da viagem</h3>
+            <p>Divisão de contas entre amigos: calcula quem deve quanto a quem depois de uma viagem. O algoritmo de acerto foi escrito em C e em Java, e as duas versões chegam ao mesmo resultado.</p>
+            <p class="tecnologias">C, Java</p>
+            <a href="https://github.com/RayssaVFF/racha-da-viagem" target="_blank" rel="noopener">Ver no GitHub</a>
+          </article>
+
+          <article class="projeto" data-tags="web">
+            <h3>Atlas da História do Brasil</h3>
+            <p>Site interativo com linha do tempo dividida em 8 capítulos, feito para estudar a história do país de forma visual.</p>
+            <p class="tecnologias">HTML, CSS, JavaScript</p>
+            <a href="https://github.com/RayssaVFF" target="_blank" rel="noopener">Ver no GitHub</a>
+          </article>
+
+          <article class="projeto" data-tags="python">
+            <h3>Jogo em Python</h3>
+            <p>Jogo desenvolvido com pygame como projeto acadêmico, com tela de Game Over redesenhada para ficar mais clara e agradável.</p>
+            <p class="tecnologias">Python, pygame</p>
+            <a href="https://github.com/RayssaVFF" target="_blank" rel="noopener">Ver no GitHub</a>
+          </article>
+        </div>
+        <p class="vazio" id="vazio" hidden>Nenhum projeto com essa tecnologia por enquanto.</p>
+      </div>
+    </section>
+
+    <section id="experiencia" class="faixa">
+      <div class="container">
+        <h2>Experiência e formação</h2>
+        <ol class="linha-tempo">
+          <li>
+            <h3>Engenharia de Software</h3>
+            <p class="meta">Universidade São Judas Tadeu (USJT), cursando</p>
+            <p>Estudo de programação, desenvolvimento web, metodologias ágeis e projetos acadêmicos aplicados.</p>
+          </li>
+          <li>
+            <h3>Área administrativa e acadêmica</h3>
+            <p class="meta">Experiência profissional</p>
+            <p>Atuação com rotinas administrativas e acadêmicas. Criei procedimentos operacionais que padronizaram as atividades do setor e melhoraram a organização do trabalho.</p>
+          </li>
+          <li>
+            <h3>Jovem Bolsa Trabalho</h3>
+            <p class="meta">Aos 15 anos</p>
+            <p>Primeiro contato com programação e início da minha trajetória na tecnologia.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container contato">
+        <h2>Vamos conversar</h2>
+        <p>Estou buscando estágio em tecnologia. Se tiver uma vaga ou quiser ver mais do meu código, o melhor caminho é o GitHub.</p>
+        <div class="acoes">
+          <a class="botao" href="https://github.com/RayssaVFF" target="_blank" rel="noopener">github.com/RayssaVFF</a>
+          <!-- Para adicionar e-mail ou LinkedIn, inclua aqui um link no mesmo formato -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>RayssaVFF, estudante de Engenharia de Software na USJT</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
